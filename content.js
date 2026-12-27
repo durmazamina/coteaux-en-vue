@@ -5,7 +5,7 @@ window.SITE_CONTENT = {
   },
   "seo": {
     "titre": "Location avec piscine à Aureville, sud de Toulouse · Coteaux en Vue",
-    "description": "Location de vacances à Aureville, au sud de Toulouse : deux logements avec piscine, terrasse privée et parking gratuit. Réservez en direct, sans frais de plateforme."
+    "description": "Location de vacances près de Toulouse, à Aureville, à côté de Goyrans et Lacroix-Falgarde : deux logements avec piscine et parking gratuit. Réservez en direct."
   },
   "contact": {
     "email": "coteauxenvue@outlook.com",
@@ -241,7 +241,7 @@ window.SITE_CONTENT = {
   "alentours": {
     "surtitre": "À faire, à voir",
     "titre": "Toulouse et ses environs",
-    "texte": "Au calme de la campagne, tout en restant proche de la Ville rose et de ses trésors.",
+    "texte": "Au calme de la campagne, tout en restant proche de la Ville rose et de ses trésors. Aureville est entourée de Goyrans, Lacroix-Falgarde, Clermont-le-Fort, Vigoulet-Auzil, Corronsac, Espanès, Mervilla et Rebigue. Un logement pratique si vous rendez visite à des proches ou travaillez dans le secteur.",
     "lieux": [
       {
         "nom": "La Granja Del Castel",
