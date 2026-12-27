@@ -4,8 +4,8 @@ window.SITE_CONTENT = {
     "nomFin": "coteaux en vue"
   },
   "seo": {
-    "titre": "Les Coteaux en Vue · Location avec piscine près de Toulouse",
-    "description": "Deux logements en rez-de-jardin avec piscine et terrasse privée à Aureville, sur les coteaux toulousains, à moins de 10 minutes de Toulouse. Réservez en direct auprès d'Amina"
+    "titre": "Location avec piscine à Aureville, sud de Toulouse · Coteaux en Vue",
+    "description": "Location de vacances à Aureville, au sud de Toulouse : deux logements avec piscine, terrasse privée et parking gratuit. Réservez en direct, sans frais de plateforme."
   },
   "contact": {
     "email": "coteauxenvue@outlook.com",
@@ -42,7 +42,7 @@ window.SITE_CONTENT = {
   "logements": {
     "surtitre": "Nos logements",
     "titre": "Deux appartements, un même art de recevoir",
-    "texte": "Chaque logement dispose d'une chambre séparée, d'un salon lumineux, d'une grande salle de bain et de sa propre terrasse, ouverte sur le jardin et la piscine.",
+    "texte": "À Aureville, au sud de Toulouse, chaque logement dispose d'une chambre séparée, d'un salon lumineux, d'une grande salle de bain et de sa propre terrasse, ouverte sur le jardin et la piscine.",
     "items": [
       {
         "nom": "Coteaux en Vue",
@@ -127,7 +127,7 @@ window.SITE_CONTENT = {
       {
         "icone": "cafe",
         "titre": "Nespresso",
-        "texte": "quelques capsules offert"
+        "texte": "Quelques capsules offertes"
       }
     ]
   },
@@ -140,7 +140,7 @@ window.SITE_CONTENT = {
         "images": [
           {
             "src": "images/02-piscine-maison.jpg",
-            "alt": "La maison et la piscine"
+            "alt": "La maison et la piscine à Aureville, près de Toulouse"
           },
           {
             "src": "images/01-salon-sejour.jpg",
@@ -164,7 +164,7 @@ window.SITE_CONTENT = {
           },
           {
             "src": "images/dsc-6201-hdr.jpg",
-            "alt": "piscine et jardin"
+            "alt": "Piscine et jardin de la location à Aureville"
           },
           {
             "src": "images/03-sejour-salle-a-manger.jpg",
@@ -172,19 +172,19 @@ window.SITE_CONTENT = {
           },
           {
             "src": "images/dsc-6270-hdr.jpg",
-            "alt": "cuisine coteaux en vue Studio"
+            "alt": "Cuisine équipée de Coteaux en Vue Studio"
           },
           {
             "src": "images/dsc-6249-hdr.jpg",
-            "alt": "Chambre Studio séparé avec Rideaux"
+            "alt": "Coin chambre du Studio séparé par des rideaux"
           },
           {
             "src": "images/dsc-6243-hdr.jpg",
-            "alt": "Terrasse de Studio de 25 m2"
+            "alt": "Terrasse privée du Studio, 25 m²"
           },
           {
             "src": "images/dsc-6267.jpg",
-            "alt": "tete de lit "
+            "alt": "Tête de lit"
           }
         ]
       }
@@ -245,7 +245,7 @@ window.SITE_CONTENT = {
     "lieux": [
       {
         "nom": "La Granja Del Castel",
-        "duree": "10 minutes à pieds"
+        "duree": "10 minutes à pied"
       },
       {
         "nom": "Quartier des Carmes, Toulouse",
